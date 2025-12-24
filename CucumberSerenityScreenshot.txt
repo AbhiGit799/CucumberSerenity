@@ -1,0 +1,5 @@
+In this Selenium-Cucumber-BDD Project. We are generating serenity report.
+Which will contains:-
+a) Application URL details.
+b) Execution DateTime.
+c) And downloadable screenshots.
